@@ -6,7 +6,7 @@ The database compilation and query code as it is now. Open `3-query.R` and edit 
 ### blkdrum
 `StandardizeIndexGLM2_PSEGBlackDrum-jess.R` is my code for the black drum index, that runs off my data pulls from PSEG. To update, need to pull seine catch and length from PSEG. "out" is the directory where the output file will be written
 
-### LINDY
+### ocindex
 Lindy's SAS index code converted to R. Edit `spp_run.R` to specify species, area, cruise, and "outdir" where the output files will be generated
 
 ### mrip
