@@ -8,3 +8,6 @@ The database compilation and query code as it is now. Open `3-query.R` and edit 
 
 ### LINDY
 Lindy's SAS index code converted to R. How to...
+
+### mrip
+`inhouse_outlier_id.R` is my script for our in-house process of generating outputs to identify MRIP outliers. Need to update the wave and prelim year for a given run
