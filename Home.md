@@ -9,7 +9,7 @@ The database compilation and query code as it is now. Open `3-query.R` and edit 
 ### NJOTindex_stratified
 Lindy's SAS index code converted to R. Edit `spp_run.R` to specify species, area, cruise, and "outdir" where the output files will be generated
 
-### mrip
+### mrip_inhouse
 `inhouse_outlier_id.R` is my script for our in-house process of generating outputs to identify MRIP outliers. Need to update the wave and prelim year for a given run. The .Renviron var "OUT" is the path where the files will be written out
 
 my other repos of projects that need to be managed separately:  
