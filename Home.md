@@ -47,3 +47,4 @@ Once you have entered the data, look for errors. My recommended way to do this i
         - categories that should be lumped
    - sort the column to see high and low values, to see if something unexpected ends up at the top or bottom
 3. For numeric columns, look at min and max values. Do they make sense?
+4. If you have an identifier to match across datasets, are all the values for that identifier in each set? Should they be? Investigate to see if there are missing records that should be there
