@@ -1,20 +1,22 @@
-### pseg
-The database compilation and query code as it is now. Open `4-query.R` and edit the species name, and run the script. It will write the output files to whatever directory is stored in "out"
+# Data Standards
 
-### mrip-in-house
-`inhouse_outlier_id.R` is my script for our in-house process of generating outputs to identify MRIP outliers. Need to update the wave and prelim year for a given run. The .Renviron var "OUT" is the path where the files will be written out
+In creating datasets to be used in R, as well as to relate to each other, there are certain considerations that make life easier and also get data into analysis-ready shape!
 
-### njot-index-stratified
-Lindy's SAS index code converted to R. Edit `spp_run.R` to specify species, area, cruise, and "outdir" where the output files will be generated
+## Structure
+- column names
+    - Make them machine readable: use only letters, numbers and _
+    - Choose a case and keep naming consistent
+    - If there is a name that will be used across datasets, keep the column name identical
+        - Level 3 Sub-item (8 spaces)
+- make identifier column(s)
+    - Often, you will need an identifier to be able to reference a given row of a dataset. This could be just a column where you fill the values with the row number, or it could be whatever unique combination of values separates records in the datasheet
+    - Create a "notes" column if absolutely necessary to add notes beyond the values as they are recorded
+    - If data will be used across different datasets (e.g. 2 spreadsheets that need to be joined) create a unique identifier so you can match them up
+- best practice: create a data dictionary where every column is defined, with units, and additional descriptors or notes beyond the machine-ready simpler column names.
 
-### species-indices
+## Values
+In a given column, the values should mean the same thing across all rows, as well as be the same type. For example, a column representing wind speed should contain only numbers (thus being a numeric type variable) and should be in the same unit for all cells in the column.
 
-#### black-drum
-`StandardizeIndexGLM2_PSEGBlackDrum-jess.R` is my code for the black drum index, that runs off my data pulls from PSEG. To update, need to pull seine catch and length from PSEG. "out" is the directory where the output file will be written
-
-#### horseshoe-crab
-This is the code for the horseshoe crab assessment, which has to be run by sex and season. Run `hsc.R` and specify sex and season to get each index out. The first returned element "Index" is the index, whereas the 2nd returned element "index" has missing years removed to better facilitate plotting (i.e. it won't put a 0 point when there was no sampling that year).
-
-my other repos of projects that need to be managed separately:  
-[tog update](https://github.com/dendroica/tog)  
-[MRIP R package](https://github.com/dendroica/mriptools)  
+1. Choose the most appropriate data type for the column
+   - tip: if an identifier is all numbers, it should still be a character string
+2. Ensure all values are the same type (i.e. if it's integer, all integers, no labels with units etc.)
