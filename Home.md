@@ -19,7 +19,7 @@ All final outputs to be shared should be in CSV, a database (not Access!😺) or
 ## Values
 In a given column, the values should mean the same thing across all rows, as well as be the same type. For example, a column representing wind speed should contain only numbers (thus being a numeric type variable) and should be in the same unit for all cells in the column. In other words, the point is for all of the values in a given column to be directly comparable.
 
-1. Choose the most appropriate data type for the column
+1. Choose the most appropriate data type for the column. To do this, think about how the variable will be used in an analysis
    - Tip: if an identifier is all numbers, it should still be a character string
 2. Ensure all values are that same type (e.g. if it's integer, all values should be only integers, no labels with units etc. in any cells)
    - 🚨Excel caution: if you choose to use Excel for data entry/manipulation, be aware of how it notoriously changes or encodes variable types (e.g. the infamous date/time problems)
