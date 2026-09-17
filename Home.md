@@ -9,7 +9,6 @@ All final outputs to be shared should be in CSV, a database (not Access!😺) or
 - column names
     - Make them machine readable: use only letters, numbers and _
     - Choose [a case](https://amydegregorio.com/2020/10/25/programming-case-types/) and keep naming consistent
-        - note: R considers a lowercase and uppercase letter different characters
     - If there is a name that will be used across datasets, keep the column name identical
 - make identifier column(s)
     - Often, you will need an identifier to be able to reference a given row of a dataset. This could be just a column where you fill the values with the row number, or it could be whatever unique combination of values separates records in the datasheet
@@ -21,6 +20,9 @@ All final outputs to be shared should be in CSV, a database (not Access!😺) or
 In a given column, the values should mean the same thing across all rows, as well as be the same type. For example, a column representing wind speed should contain only numbers (thus being a numeric type variable) and should be in the same unit for all cells in the column. In other words, the point is for all of the values in a given column to be directly comparable.
 
 1. Choose the most appropriate data type for the column
-   - tip: if an identifier is all numbers, it should still be a character string
+   - Tip: if an identifier is all numbers, it should still be a character string
 2. Ensure all values are that same type (i.e. if it's integer, all integers, no labels with units etc. in any cells)
    - 🚨Excel caution: if you choose to use Excel for data entry/manipulation, be aware of how it notoriously changes or encodes variable types (e.g. the infamous date/time problems)
+3. If it's a character string that will be a categorical variable (i.e. groups or effects in an analysis)...
+    - Define your categories of interest and apply them such that only the exact values for each category are in the column (for example, if your categories are A, B and C, ONLY use those values and clean the data so that there are no variations, e.g. no "A" "cat A" etc.)
+    - Keep even letter case identical. Systems like R and others consider different case letters to be different characters
