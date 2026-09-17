@@ -25,4 +25,4 @@ In a given column, the values should mean the same thing across all rows, as wel
    - 🚨Excel caution: if you choose to use Excel for data entry/manipulation, be aware of how it notoriously changes or encodes variable types (e.g. the infamous date/time problems)
 3. If it's a character string that will be a categorical variable (i.e. groups or effects in an analysis)...
     - Define your categories of interest and apply them such that only the exact values for each category are in the column (for example, if your categories are A, B and C, ONLY use those values and clean the data so that there are no variations, e.g. no "A" "cat A" etc.)
-    - Keep even letter case identical. Systems like R and others consider different case letters to be different characters
+    - Keep letter case identical for each category. Systems like R and others consider different case letters to be different characters
