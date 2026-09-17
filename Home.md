@@ -20,6 +20,7 @@ All final outputs to be shared should be in CSV, a database (not Access!😺) or
 In a given column, the values should mean the same thing across all rows, as well as be the same type. For example, a column representing wind speed should contain only numbers and should be in the same unit for all cells in the column. In other words, the point is for all of the values in a given column to be directly comparable.
 
 1. Choose the most appropriate data type for the column. To do this, think about how the variable will be used in an analysis (e.g. something may often be written out as a fraction, but the most appropriate predictor is numeric)
+   - Convert values to the best type if necessary
    - Tip: if an identifier is all numbers, it should still be a character string (which also prevents it from being converted to scientifc notation)
 2. Ensure all values are that same type (e.g. if it's integer, all values should be only integers, no labels with units etc. in any cells)
    - 🚨Excel caution: if you choose to use Excel for data entry/manipulation, be aware of how it notoriously changes or encodes variable types (e.g. the infamous date/time problems)
@@ -27,3 +28,13 @@ In a given column, the values should mean the same thing across all rows, as wel
 4. If it's a character string that will be a categorical variable (i.e. groups or effects in an analysis)...
     - Define your categories of interest and apply them such that only the exact values for each category are in the column (for example, if your categories are A, B and C, ONLY use those values and clean the data so that there are no variations, e.g. no "A" "cat A" etc.)
     - Keep letter case identical for each category. Systems like R and others consider different case letters to be different characters
+5. If a value is NA, leave the cell blank (rather than typing "NA" etc.)
+
+## Data Cleaning
+Once you have entered the data, look for errors. My recommended way to do this is to read it into your analytical software of choice, where it can be easier to spot an unintentional data type variation. I do all of my data checking in R, reading in the dataset and doing the following operations.
+
+1. Check the variable type of each column, and see if it's what you expect (e.g. if a column that is of type double is read in as a character, that's a clue that a letter or whitespace is hiding in a given cell)
+2. To find unexpected values, look at the unique values in each column. This is an easy way to find...
+    - the wrong type of value entered into a column
+    - incorrect whitespaces
+3. For numeric columns, look at min and max values. Do they make sense?
