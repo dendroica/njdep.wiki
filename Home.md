@@ -19,4 +19,4 @@ In a given column, the values should mean the same thing across all rows, as wel
 
 1. Choose the most appropriate data type for the column
    - tip: if an identifier is all numbers, it should still be a character string
-2. Ensure all values are the same type (i.e. if it's integer, all integers, no labels with units etc.)
+2. Ensure all values are the same type (i.e. if it's integer, all integers, no labels with units etc. in any cells)
