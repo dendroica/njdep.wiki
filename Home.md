@@ -23,7 +23,7 @@ In a given column, the values should mean the same thing across all rows, as wel
    - Tip: if an identifier is all numbers, it should still be a character string
 2. Ensure all values are that same type (e.g. if it's integer, all values should be only integers, no labels with units etc. in any cells)
    - 🚨Excel caution: if you choose to use Excel for data entry/manipulation, be aware of how it notoriously changes or encodes variable types (e.g. the infamous date/time problems)
-3. Beware of leading/trailing/extra white spaces. These can hide, and cause a change in variable type when read in or cause 2 values to differ unintentionally (e.g. in R, this could accidentally turn into "apple" and "apple " read as 2 separate values). 
+3. Beware of leading/trailing/extra white spaces. These can hide, and cause a change in variable type when read in or cause 2 values to differ unintentionally (e.g. in R, this could accidentally turn into "apple" and "apple " read as 2 separate values)
 4. If it's a character string that will be a categorical variable (i.e. groups or effects in an analysis)...
     - Define your categories of interest and apply them such that only the exact values for each category are in the column (for example, if your categories are A, B and C, ONLY use those values and clean the data so that there are no variations, e.g. no "A" "cat A" etc.)
     - Keep letter case identical for each category. Systems like R and others consider different case letters to be different characters
