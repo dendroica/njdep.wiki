@@ -25,10 +25,14 @@ In a given column, the values should mean the same thing across all rows, as wel
 2. Ensure all values are that same type (e.g. if it's integer, all values should be only integers, no labels with units etc. in any cells)
    - 🚨Excel caution: if you choose to use Excel for data entry/manipulation, be aware of how it notoriously changes or encodes variable types (e.g. the infamous date/time problems)
 3. Beware of leading/trailing/extra white spaces. These can hide, and cause a change in variable type when read in or cause 2 values to differ unintentionally (e.g. in R, this could accidentally turn into "apple" and "apple " read as 2 separate values)
-4. If it's a character string that will be a categorical variable (i.e. groups or effects in an analysis)...
+4. If a value is NA, leave the cell blank (rather than typing "NA" etc.)
+
+### Type specific considerations
+- Numeric values: be careful to make sure it is the same quantity on the same scale in every cell in the column (is the column a total number, a number per x, a ratio, etc.?)
+- If it's a character string that will be a categorical variable (i.e. groups or effects in an analysis)...
     - Define your categories of interest and apply them such that only the exact values for each category are in the column (for example, if your categories are A, B and C, ONLY use those values and clean the data so that there are no variations, e.g. no "A" "cat A" etc.)
     - Keep letter case identical for each category. Systems like R and others consider different case letters to be different characters
-5. If a value is NA, leave the cell blank (rather than typing "NA" etc.)
+
 
 ## Data Cleaning
 Once you have entered the data, look for errors. My recommended way to do this is to read it into your analytical software of choice, where it can be easier to spot an unintentional data type variation. I do all of my data checking in R, reading in the dataset and doing the following operations.
