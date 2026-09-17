@@ -39,9 +39,11 @@ In a given column, the values should mean the same thing across all rows, as wel
 Once you have entered the data, look for errors. My recommended way to do this is to read it into your analytical software of choice, where it can be easier to spot an unintentional data type variation. I do all of my data checking in R, reading in the dataset and doing the following operations.
 
 1. Check the variable type of each column, and see if it's what you expect (e.g. if a column that is of type double is read in as a character, that's a clue that a letter or whitespace is hiding in a given cell)
-2. To find unexpected values, look at the unique values in each column. This is an easy way to find...
-    - the wrong type of value entered into a column
-    - incorrect whitespaces
-    - typos
-    - categories that should be lumped
+2. To find unexpected values...
+    - look at the unique values in each column, if there aren't many. This is an easy way to find...
+        - the wrong type of value entered into a column
+        - incorrect whitespaces
+        - typos
+        - categories that should be lumped
+   - sort the column to see high and low values, to see if something unexpected ends up at the top or bottom
 3. For numeric columns, look at min and max values. Do they make sense?
