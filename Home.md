@@ -41,4 +41,6 @@ Once you have entered the data, look for errors. My recommended way to do this i
 2. To find unexpected values, look at the unique values in each column. This is an easy way to find...
     - the wrong type of value entered into a column
     - incorrect whitespaces
+    - typos
+    - categories that should be lumped
 3. For numeric columns, look at min and max values. Do they make sense?
