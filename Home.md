@@ -1,6 +1,9 @@
 # Data Standards
 
-In creating datasets to be used in R, as well as to relate to each other, there are certain considerations that make life easier and also get data into analysis-ready shape!
+In creating datasets to be used in R, as well as to relate to each other, there are certain considerations that make life easier and also get data into analysis-ready shape! These standards also ensure more interoperability and less potential for code breakage, so wins all around.😊
+
+## Output
+All final outputs to be shared should be in CSV, a database (not Access!😺) or an analysis specific file (e.g. *.RData). While Microsoft products may be convenient for data entry or other functions, they are generally bad data storage formats, in that they're platform specific (Windows) and often have complicated value encoding under the hood. Dealing with Excel files in R requires non-native 3rd party plugins to read them. Dealing with Access requires a separate installation of an older version of R(!) and running your script on the command line. (While there are workarounds, I wonder how often they will be available before being deprecated.) The best data formats are the simplest, have strict data representations and/or those that work across platforms. So, a set of separate CSVs is preferable to an Excel workbook with multiple sheets, and so on. (Users can always choose to put them into an Excel workbook for analysis if they prefer, etc.)
 
 ## Structure
 - column names
@@ -19,4 +22,5 @@ In a given column, the values should mean the same thing across all rows, as wel
 
 1. Choose the most appropriate data type for the column
    - tip: if an identifier is all numbers, it should still be a character string
-2. Ensure all values are the same type (i.e. if it's integer, all integers, no labels with units etc. in any cells)
+2. Ensure all values are that same type (i.e. if it's integer, all integers, no labels with units etc. in any cells)
+   - 🚨Excel caution: if you choose to use Excel for data entry/manipulation, be aware of how it notoriously changes or encodes variable types (e.g. the infamous date/time problems)
