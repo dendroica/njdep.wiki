@@ -21,7 +21,7 @@ In a given column, the values should mean the same thing across all rows, as wel
 
 1. Choose the most appropriate data type for the column
    - Tip: if an identifier is all numbers, it should still be a character string
-2. Ensure all values are that same type (i.e. if it's integer, all integers, no labels with units etc. in any cells)
+2. Ensure all values are that same type (e.g. if it's integer, all values should be only integers, no labels with units etc. in any cells)
    - 🚨Excel caution: if you choose to use Excel for data entry/manipulation, be aware of how it notoriously changes or encodes variable types (e.g. the infamous date/time problems)
 3. If it's a character string that will be a categorical variable (i.e. groups or effects in an analysis)...
     - Define your categories of interest and apply them such that only the exact values for each category are in the column (for example, if your categories are A, B and C, ONLY use those values and clean the data so that there are no variations, e.g. no "A" "cat A" etc.)
