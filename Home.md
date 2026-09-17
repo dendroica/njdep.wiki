@@ -10,8 +10,8 @@ In creating datasets to be used in R, as well as to relate to each other, there 
         - Level 3 Sub-item (8 spaces)
 - make identifier column(s)
     - Often, you will need an identifier to be able to reference a given row of a dataset. This could be just a column where you fill the values with the row number, or it could be whatever unique combination of values separates records in the datasheet
-    - Create a "notes" column if absolutely necessary to add notes beyond the values as they are recorded
     - If data will be used across different datasets (e.g. 2 spreadsheets that need to be joined) create a unique identifier so you can match them up
+- Create a "notes" column if absolutely necessary to add notes beyond the values as they are recorded
 - best practice: create a data dictionary where every column is defined, with units, and additional descriptors or notes beyond the machine-ready simpler column names.
 
 ## Values
