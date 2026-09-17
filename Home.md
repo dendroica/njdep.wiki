@@ -16,7 +16,7 @@ All final outputs to be shared should be in CSV, a database (not Access!😺) or
 - Create a "notes" column if absolutely necessary to add notes beyond the values as they are recorded
 - best practice: create a data dictionary where every column is defined, with units, and additional descriptors or notes beyond the machine-ready simpler column names.
 
-## Values
+## Value Formatting
 In a given column, the values should mean the same thing across all rows, as well as be the same type. For example, a column representing wind speed should contain only numbers and should be in the same unit for all cells in the column. In other words, the point is for all of the values in a given column to be directly comparable.
 
 1. Choose the most appropriate data type for the column. To do this, think about how the variable will be used in an analysis (e.g. something may often be written out as a fraction, but the most appropriate predictor is numeric)
