@@ -15,7 +15,7 @@ In creating datasets to be used in R, as well as to relate to each other, there 
 - best practice: create a data dictionary where every column is defined, with units, and additional descriptors or notes beyond the machine-ready simpler column names.
 
 ## Values
-In a given column, the values should mean the same thing across all rows, as well as be the same type. For example, a column representing wind speed should contain only numbers (thus being a numeric type variable) and should be in the same unit for all cells in the column.
+In a given column, the values should mean the same thing across all rows, as well as be the same type. For example, a column representing wind speed should contain only numbers (thus being a numeric type variable) and should be in the same unit for all cells in the column. In other words, the point is for all of the values in a given column to be directly comparable.
 
 1. Choose the most appropriate data type for the column
    - tip: if an identifier is all numbers, it should still be a character string
