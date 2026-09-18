@@ -48,3 +48,6 @@ Once you have entered the data, look for errors. My recommended way to do this i
    - sort the column to see high and low values, to see if something unexpected ends up at the top or bottom
 3. For numeric columns, look at min and max values. Do they make sense?
 4. If you have an identifier to match across datasets, are all the values for that identifier in each set? Should they be? Investigate to see if there are missing records that should be there
+5. If you're working in R and casting variable types, you might get this warning "NAs introduced by coercion." It means there were values it could not be converted into the type, so find those new NAs and figure out what values could not be converted/why
+6. Make sure there aren't duplicated values in columns where there shouldn't be
+7. Spatial data: plot or understand the bounds (e.g. lat/lon) of your data, and look for erroneous values outside the expected bounds
